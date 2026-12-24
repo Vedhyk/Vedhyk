@@ -32,11 +32,11 @@
 <br />
 
 <p>
+  <a href="https://vedhyk.vercel.app"><strong>Portfolio</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://soor-web.vercel.app"><strong>SOOR Website</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/Vedhyk/SOOR"><strong>SOOR Source</strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://sowell-website.vercel.app"><strong>SOWELL</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/Vedhyk/soor-releases"><strong>Releases</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
@@ -83,20 +83,33 @@
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sowell-website.vercel.app">
-        <img src="./assets/card-sowell.svg" width="100%" alt="SOWELL Website — Astro marketing platform and Telegram mini-app" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/Vedhyk/suno-songwriting-system">
         <img src="./assets/card-suno.svg" width="100%" alt="suno-songwriting-system — AI-powered songwriting web tool" />
       </a>
     </td>
+  </tr>
+</table>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-clients-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-clients-light.svg" />
+  <img src="./assets/header-clients-dark.svg" width="100%" alt="Client Work" />
+</picture>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sowell-website.vercel.app">
+        <img src="./assets/card-sowell.svg" width="100%" alt="SOWELL Website — Client Astro marketing platform and Telegram mini-app" />
+      </a>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Vedhyk/hanukreajea">
-        <img src="./assets/card-hanukreajea.svg" width="100%" alt="hanukreajea — Khmer web craft and HTML experiments" />
+        <img src="./assets/card-hanukreajea.svg" width="100%" alt="hanukreajea — Client Khmer web craft and HTML experience" />
       </a>
     </td>
   </tr>
