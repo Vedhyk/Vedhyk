@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="174" viewBox="0 0 410 174">
+  <defs>
+    <linearGradient id="samBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1e47"/>
+      <stop offset="100%" stop-color="#1b3c75"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes playTl{from{transform:translateX(0)}to{transform:translateX(68px)}}
+    .tl{animation:playTl 3.8s linear infinite}
+    @media (prefers-reduced-motion: reduce){.tl{animation:none}}
+  </style>
+  <path d="M12,2 H398 L408,12 V162 L398,172 H12 L2,162 V12 Z" fill="url(#samBg)" stroke="#5588c8" stroke-width="2"/>
+  <g fill="#8fbce6" shape-rendering="crispEdges"><rect x="9" y="9" width="12" height="2"/><rect x="9" y="9" width="2" height="12"/><rect x="13" y="13" width="4" height="4"/><rect x="389" y="9" width="12" height="2"/><rect x="399" y="9" width="2" height="12"/><rect x="393" y="13" width="4" height="4"/><rect x="9" y="163" width="12" height="2"/><rect x="9" y="153" width="2" height="12"/><rect x="13" y="157" width="4" height="4"/><rect x="389" y="163" width="12" height="2"/><rect x="399" y="153" width="2" height="12"/><rect x="393" y="157" width="4" height="4"/></g>
+  <!-- Mini dubbing timeline -->
+  <g shape-rendering="crispEdges">
+    <rect x="306" y="34" width="74" height="36" fill="#08132d" stroke="#5588c8" stroke-width="1.5"/>
+    <rect x="312" y="41" width="28" height="6" fill="#8fbce6"/>
+    <rect x="344" y="41" width="22" height="6" fill="#5588c8"/>
+    <rect x="312" y="51" width="46" height="6" fill="#f0c869" opacity="0.88"/>
+    <rect x="312" y="61" width="34" height="4" fill="#8fbce6" opacity="0.55"/>
+    <rect class="tl" x="310" y="32" width="2" height="40" fill="#f4f8ff"/>
+  </g>
+  <text x="28" y="42" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#f0c869">KHMER DUBBING STUDIO</text>
+  <text x="28" y="76" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans Khmer', sans-serif" font-size="20" font-weight="700" fill="#f4f8ff">Samleng Studio <tspan fill="#8fbce6" font-size="16" font-weight="500">សំឡេង</tspan></text>
+  <text x="28" y="106" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans Khmer', sans-serif" font-size="13.5" fill="#b8d2f0">Local-first workstation for Khmer</text>
+  <text x="28" y="125" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans Khmer', sans-serif" font-size="13.5" fill="#b8d2f0">dubbing, subtitles &amp; video cleanup.</text>
+  <rect x="28" y="141" width="8" height="8" fill="#f0c869"/>
+  <text x="43" y="149" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#d6e9ff">JavaScript · Electron · Tauri</text>
+</svg>

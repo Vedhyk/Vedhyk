@@ -34,6 +34,8 @@
 <p>
   <a href="https://soor-web.vercel.app"><strong>SOOR Website</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://sowell-website.vercel.app"><strong>SOWELL</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/Vedhyk/soor-releases"><strong>Releases</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://www.facebook.com/profile.php?id=61597169447142"><strong>Facebook</strong></a>
@@ -56,12 +58,36 @@
 <br />
 
 <a href="https://soor-web.vercel.app">
-  <img src="./assets/card-soor.svg" width="100%" alt="SOOR (សូរ) — Khmer and English desktop voice keyboard for macOS, Windows, and Linux" />
+  <img src="./assets/card-soor.svg" width="100%" alt="SOOR (សូរ) — Khmer and English voice-to-text across desktop and mobile" />
 </a>
 
 <br />
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Vedhyk/Samleng-Studio">
+        <img src="./assets/card-samleng.svg" width="100%" alt="Samleng Studio (សំឡេង) — Khmer dubbing, subtitles, and video cleanup workstation" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Vedhyk/Samleng-3D-Studio">
+        <img src="./assets/card-samleng-3d.svg" width="100%" alt="Samleng-3D-Studio — Independent Blender 3D explainer-shorts studio" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Vedhyk/notebookmusic-visualizer">
+        <img src="./assets/card-visualizer.svg" width="100%" alt="notebookmusic-visualizer — AI lyric sync and music visualizer" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sowell-website.vercel.app">
+        <img src="./assets/card-sowell.svg" width="100%" alt="SOWELL Website — Astro marketing platform and Telegram mini-app" />
+      </a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Vedhyk/suno-songwriting-system">
@@ -121,7 +147,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img src="./assets/stack-dark.svg" width="100%" alt="TypeScript, React 19, Next.js 16, Rust, GSAP, HTML/CSS, Voice AI" />
+  <img src="./assets/stack-dark.svg" width="100%" alt="Rust, TypeScript, React, Astro, Python, Blender, Voice AI" />
 </picture>
 
 <br />
