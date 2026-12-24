@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-khmer-blue-animate.svg",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#d6e9ff",
+  "strongColor": "#f0c869",
+  "weakColor": "#8fbce6",
+  "radarColor": "#f0c869",
+  "growingAnimation": true,
+  "contribColors": [
+    "#16223a",
+    "#1e4280",
+    "#3b6db5",
+    "#5588c8",
+    "#8fbce6"
+  ]
+}

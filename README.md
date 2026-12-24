@@ -5,6 +5,14 @@
 </picture>
 
 <br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+  <img src="./assets/terminal-dark.svg" width="100%" alt="Live status terminal — Khmer by origin. Global by vision. Think. Build. Become." />
+</picture>
+
+<br />
 <br />
 
 <picture>
@@ -42,6 +50,12 @@
 <br />
 
 <a href="https://soor-web.vercel.app">
+  <img src="./assets/oscilloscope-soor.svg" width="100%" alt="SOOR Acoustic Signal Scope — morphing waveform animation" />
+</a>
+
+<br />
+
+<a href="https://soor-web.vercel.app">
   <img src="./assets/card-soor.svg" width="100%" alt="SOOR (សូរ) — Khmer and English desktop voice keyboard for macOS, Windows, and Linux" />
 </a>
 
@@ -65,9 +79,70 @@
 <br />
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-signal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-signal-light.svg" />
+  <img src="./assets/header-signal-dark.svg" width="100%" alt="Architecture and Flow" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lattice-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/lattice-light.svg" />
+  <img src="./assets/lattice-dark.svg" width="100%" alt="Animated signal flow from Khmer and English voice input to desktop apps and studio web tools" />
+</picture>
+
+<br />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-ethos-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-ethos-light.svg" />
+  <img src="./assets/header-ethos-dark.svg" width="100%" alt="Think Build Become" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
+  <img src="./assets/pillars-dark.svg" width="100%" alt="Think Build Become pillars" />
+</picture>
+
+<br />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-stack-light.svg" />
+  <img src="./assets/header-stack-dark.svg" width="100%" alt="Craft and Stack" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" width="100%" alt="TypeScript, React 19, Next.js 16, Rust, GSAP, HTML/CSS, Voice AI" />
+</picture>
+
+<br />
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-contrib-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-contrib-light.svg" />
-  <img src="./assets/header-contrib-dark.svg" width="100%" alt="Contribution Signal" />
+  <img src="./assets/header-contrib-dark.svg" width="100%" alt="3D Contribution Skyline" />
+</picture>
+
+<br />
+
+<img src="./profile-3d-contrib/profile-khmer-blue-animate.svg" width="100%" alt="Animated 3D isometric contribution skyline in Khmer Pixel Blue" />
+
+<br />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-snake-light.svg" />
+  <img src="./assets/header-snake-dark.svg" width="100%" alt="Contribution Signal" />
 </picture>
 
 <br />

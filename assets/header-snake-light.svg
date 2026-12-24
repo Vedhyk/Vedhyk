@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46">
+  <rect x="0" y="22" width="253" height="2" fill="#9dbfe2" opacity="0.72"/>
+  <rect x="586" y="22" width="254" height="2" fill="#9dbfe2" opacity="0.72"/>
+  <path d="M276,6 H563 L570,13 V33 L563,40 H276 L269,33 V13 Z" fill="#0d1e47" stroke="#5588c8" stroke-width="2"/>
+  <g shape-rendering="crispEdges">
+    <rect x="290.0" y="19.9" width="2.0" height="6.1" fill="#8fbce6"/><rect x="287.9" y="22.0" width="6.1" height="2.0" fill="#8fbce6"/>
+    <rect x="547.0" y="19.9" width="2.0" height="6.1" fill="#8fbce6"/><rect x="544.9" y="22.0" width="6.1" height="2.0" fill="#8fbce6"/>
+  </g>
+  <text x="420.0" y="27.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#f4f8ff">CONTRIBUTION SIGNAL</text>
+</svg>
