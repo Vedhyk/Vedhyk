@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46">
+  <rect x="0" y="22" width="288" height="2" fill="#9dbfe2" opacity="0.7"/>
+  <rect x="551" y="22" width="289" height="2" fill="#9dbfe2" opacity="0.7"/>
+  <path d="M311,6 H528 L535,13 V33 L528,40 H311 L304,33 V13 Z" fill="#0d1e47" stroke="#5588c8" stroke-width="2"/>
+  <g shape-rendering="crispEdges">
+    <rect x="325.0" y="19.9" width="2.0" height="6.1" fill="#8fbce6"/><rect x="322.9" y="22.0" width="6.1" height="2.0" fill="#8fbce6"/>
+    <rect x="512.0" y="19.9" width="2.0" height="6.1" fill="#8fbce6"/><rect x="509.9" y="22.0" width="6.1" height="2.0" fill="#8fbce6"/>
+  </g>
+  <text x="420.0" y="27.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#f4f8ff">FEATURED WORK</text>
+</svg>
