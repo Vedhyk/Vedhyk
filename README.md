@@ -34,6 +34,8 @@
 <p>
   <a href="https://soor-web.vercel.app"><strong>SOOR Website</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/Vedhyk/SOOR"><strong>SOOR Source</strong></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://sowell-website.vercel.app"><strong>SOWELL</strong></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/Vedhyk/soor-releases"><strong>Releases</strong></a>
@@ -57,7 +59,7 @@
 
 <br />
 
-<a href="https://soor-web.vercel.app">
+<a href="https://github.com/Vedhyk/SOOR">
   <img src="./assets/card-soor.svg" width="100%" alt="SOOR (សូរ) — Khmer and English voice-to-text across desktop and mobile" />
 </a>
 
@@ -69,12 +71,16 @@
       <img src="./assets/card-samleng.svg" width="100%" alt="Samleng Studio (សំឡេង) — Private studio workstation for Khmer dubbing, subtitles, and video cleanup" />
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/card-samleng-3d.svg" width="100%" alt="Samleng-3D-Studio — Private Blender 3D explainer-shorts studio" />
+      <a href="https://github.com/Vedhyk/Samleng-3D-Studio">
+        <img src="./assets/card-samleng-3d.svg" width="100%" alt="Samleng-3D-Studio — Independent Blender 3D explainer-shorts studio" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/card-visualizer.svg" width="100%" alt="notebookmusic-visualizer — Private AI lyric sync and music visualizer" />
+      <a href="https://github.com/Vedhyk/notebookmusic-visualizer">
+        <img src="./assets/card-visualizer.svg" width="100%" alt="notebookmusic-visualizer — AI lyric sync and music visualizer" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://sowell-website.vercel.app">
