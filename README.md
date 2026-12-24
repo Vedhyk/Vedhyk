@@ -66,21 +66,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Vedhyk/Samleng-Studio">
-        <img src="./assets/card-samleng.svg" width="100%" alt="Samleng Studio (សំឡេង) — Khmer dubbing, subtitles, and video cleanup workstation" />
-      </a>
+      <img src="./assets/card-samleng.svg" width="100%" alt="Samleng Studio (សំឡេង) — Private studio workstation for Khmer dubbing, subtitles, and video cleanup" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Vedhyk/Samleng-3D-Studio">
-        <img src="./assets/card-samleng-3d.svg" width="100%" alt="Samleng-3D-Studio — Independent Blender 3D explainer-shorts studio" />
-      </a>
+      <img src="./assets/card-samleng-3d.svg" width="100%" alt="Samleng-3D-Studio — Private Blender 3D explainer-shorts studio" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Vedhyk/notebookmusic-visualizer">
-        <img src="./assets/card-visualizer.svg" width="100%" alt="notebookmusic-visualizer — AI lyric sync and music visualizer" />
-      </a>
+      <img src="./assets/card-visualizer.svg" width="100%" alt="notebookmusic-visualizer — Private AI lyric sync and music visualizer" />
     </td>
     <td width="50%" valign="top">
       <a href="https://sowell-website.vercel.app">
@@ -148,6 +142,22 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
   <img src="./assets/stack-dark.svg" width="100%" alt="Rust, TypeScript, React, Astro, Python, Blender, Voice AI" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-telemetry-light.svg" />
+  <img src="./assets/header-telemetry-dark.svg" width="100%" alt="Live Language Telemetry" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img src="./assets/telemetry-dark.svg" width="100%" alt="Live public repository language distribution from GitHub API" />
 </picture>
 
 <br />

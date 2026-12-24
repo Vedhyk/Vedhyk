@@ -14,4 +14,5 @@
   <text x="28" y="125" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans Khmer', sans-serif" font-size="13.5" fill="#b8d2f0">visualizer web studio.</text>
   <rect x="28" y="141" width="8" height="8" fill="#5588c8"/>
   <text x="43" y="149" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#d6e9ff">TypeScript</text>
+  <text x="382" y="149" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#b8d2f0">PRIVATE STUDIO</text>
 </svg>
